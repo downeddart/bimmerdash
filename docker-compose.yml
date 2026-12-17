@@ -11,7 +11,7 @@ x-hardened: &hardened
 
 services:
   db:
-    image: timescale/timescaledb:2.31.0-pg16@sha256:322ae364eca3321cf2a48f1ef31213b87843413b3cf8feeebf54e999a26bb731
+    image: timescale/timescaledb:2.32.3-pg16@sha256:753531ae62fe50d3c9c0820b495521fac46652da6b6f21de634ab081114a8f7b
     restart: unless-stopped
     environment:
       POSTGRES_USER: bimmerdash
